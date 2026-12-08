@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Сайт мини-игр</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./index.js" defer></script>
+</head>
+
+<body>
+
+    <header class="hero" id="top">
+        <svg class="art" viewBox="0 0 1440 800" fill="none" stroke="#202027" stroke-width="1" aria-hidden="true">
+            <polygon points="1216,0 1298,95 1030,175 1314,188 1155,380 1388,250 1440,430 1440,0" fill="#bced35" />
+            <polyline points="1104,0 1171,78 853,153" />
+            <polyline points="1085,254 1208,254 1067,433" />
+            <polyline points="1224,458 1338,380 1422,710" />
+            <polyline points="1344,662 1357,710" />
+            <polygon points="1247,524 1303,468 1327,594" fill="#bced35" />
+            <path id="s4" d="M91 95 L98 115 L119 122 L98 129 L91 150 L84 129 L63 122 L84 115 Z" fill="#bced35" />
+            <path d="M173 69 L177 82 L190 86 L177 90 L173 103 L169 90 L156 86 L169 82 Z" />
+            <path d="M966 538 L969 553 L985 556 L969 559 L966 575 L963 559 L948 556 L963 553 Z" fill="#bced35" />
+            <path d="M1054 568 L1060 600 L1095 609 L1060 618 L1054 651 L1048 618 L1013 609 L1048 600 Z" />
+        </svg>
+        <div class="hero-text">
+            <div>
+                <h1>Добро пожаловать <br>на мой сайт мини-игр</h1>
+                <p>Тебе предстоит пройти несколько увлекательных игр. Если готов, нажимай <b>«Поехали!»</b> и
+                    <b>приступай</b>.
+                </p>
+            </div>
+            <button class="btn" id="go">Поехали!</button>
+        </div>
+        <div class="strip" aria-hidden="true">
+            <div class="strip-track" id="track"></div>
+        </div>
+    </header>
+
+    <section class="about" id="about">
+        <div class="wrap">
+            <h2>Об играх</h2>
+            <p class="lead">В моей коллекции представлено 6 игр на разные темы.<br>Игры несложные — в них может поиграть
+                каждый.<br>Все игры доступны для пользования.</p>
+            <div class="cols" id="cols"></div>
+        </div>
+    </section>
+
+    <section class="games" id="games">
+        <div class="wrap">
+            <h2>Мини-игры</h2>
+            <div id="list"></div>
+        </div>
+    </section>
+
+    <footer>
+        <svg class="deco" style="right:60px;top:-34px" width="69" height="69" viewBox="0 0 69 69" fill="#e1ff8f"
+            stroke="#202027">
+            <path d="M34.5 0 L41 28 L69 34.5 L41 41 L34.5 69 L28 41 L0 34.5 L28 28Z" />
+        </svg>
+        <svg class="deco" style="right:130px;top:34px" width="41" height="41" viewBox="0 0 41 41" fill="none"
+            stroke="#202027">
+            <path d="M20.5 0 L24.5 16.5 L41 20.5 L24.5 24.5 L20.5 41 L16.5 24.5 L0 20.5 L16.5 16.5Z" />
+        </svg>
+        Все права защищены.
+    </footer>
+
+    <div class="ov" id="ov" role="dialog" aria-modal="true">
+        <div class="box" id="box"><button class="x" id="x" aria-label="Закрыть">×</button>
+            <h3 id="gt"></h3>
+            <div id="gb"></div>
+        </div>
+    </div>
+</body>
+
+</html>
